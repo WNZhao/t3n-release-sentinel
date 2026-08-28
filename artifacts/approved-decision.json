@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "policy_revision": "2026-08-28.1",
+  "service": "checkout-api",
+  "environment": "production",
+  "commit_sha": "8f31b5e7a996",
+  "reasons": ["all_policy_checks_passed"]
+}

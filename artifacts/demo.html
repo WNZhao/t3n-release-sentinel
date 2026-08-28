@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>T3N Release Sentinel — Live Proof</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #07110f; color: #e8fff6; }
+      main { min-height: 100vh; padding: 48px; background: radial-gradient(circle at 80% 0%, #134d3d 0, transparent 38%), #07110f; }
+      header { display: flex; justify-content: space-between; gap: 32px; align-items: start; margin-bottom: 38px; }
+      .eyebrow { color: #62e7b0; font: 700 13px ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; }
+      h1 { margin: 10px 0 8px; font-size: 48px; line-height: 1; letter-spacing: -.04em; }
+      .sub { margin: 0; color: #9ec7b8; font-size: 18px; max-width: 720px; line-height: 1.5; }
+      .live { border: 1px solid #2c755e; background: #0a2a21; color: #72f1bd; padding: 10px 14px; border-radius: 999px; font-weight: 700; white-space: nowrap; }
+      .meta { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+      .panel { background: rgba(10, 29, 25, .86); border: 1px solid #21473c; border-radius: 16px; padding: 20px; box-shadow: 0 18px 50px rgba(0,0,0,.22); }
+      .label { color: #75a999; font: 700 11px ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; }
+      .value { margin-top: 8px; font: 600 15px ui-monospace, monospace; overflow-wrap: anywhere; }
+      .decisions { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .decision { min-height: 330px; }
+      .status { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px; font-weight: 800; margin: 16px 0 18px; }
+      .approved { background: #123e2f; color: #6df0b6; }
+      .blocked { background: #421c25; color: #ff9eae; }
+      .dot { width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+      pre { margin: 0; white-space: pre-wrap; font: 14px/1.55 ui-monospace, SFMono-Regular, monospace; color: #c7e8dc; }
+      footer { display: flex; justify-content: space-between; color: #6f9b8d; margin-top: 18px; font: 12px ui-monospace, monospace; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <div class="eyebrow">Terminal 3 · Trusted Execution Environment</div>
+          <h1>Release Sentinel</h1>
+          <p class="sub">Private enterprise release policy in. Auditable go/no-go decision out. Thresholds never leave the TEE.</p>
+        </div>
+        <div class="live"><span>●</span> LIVE ON SANDBOX</div>
+      </header>
+
+      <section class="meta">
+        <div class="panel"><div class="label">Contract</div><div class="value">z:584526c2…8887842:release-sentinel</div></div>
+        <div class="panel"><div class="label">Version</div><div class="value">0.1.4 · Active</div></div>
+        <div class="panel"><div class="label">Contract ID</div><div class="value">777</div></div>
+      </section>
+
+      <section class="decisions">
+        <article class="panel decision">
+          <div class="label">Live decision 01</div>
+          <div class="status approved"><span class="dot"></span> APPROVED</div>
+          <pre>{
+  "service": "checkout-api",
+  "environment": "production",
+  "commit_sha": "8f31b5e7a996",
+  "policy_revision": "2026-08-28.1",
+  "reasons": ["all_policy_checks_passed"]
+}</pre>
+        </article>
+        <article class="panel decision">
+          <div class="label">Live decision 02</div>
+          <div class="status blocked"><span class="dot"></span> BLOCKED · 8 GATES</div>
+          <pre>branch_not_allowed
+tests_failed
+coverage_below_policy
+critical_vulnerability_limit_exceeded
+high_vulnerability_limit_exceeded
+insufficient_approvals
+rollback_plan_missing
+change_ticket_missing</pre>
+        </article>
+      </section>
+
+      <footer><span>did:t3n:584526c289ce0e919bb5712af615c99ff8887842</span><span>Verified 2026-08-28 · T3N SDK 5.2.0</span></footer>
+    </main>
+  </body>
+</html>

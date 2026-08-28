@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "policy_revision": "2026-08-28.1",
+  "service": "checkout-api",
+  "environment": "production",
+  "commit_sha": "badc0ffee0dd",
+  "reasons": [
+    "branch_not_allowed",
+    "tests_failed",
+    "coverage_below_policy",
+    "critical_vulnerability_limit_exceeded",
+    "high_vulnerability_limit_exceeded",
+    "insufficient_approvals",
+    "rollback_plan_missing",
+    "change_ticket_missing"
+  ]
+}

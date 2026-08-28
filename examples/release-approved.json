@@ -1,0 +1,13 @@
+{
+  "service": "checkout-api",
+  "environment": "production",
+  "commit_sha": "8f31b5e7a996f029ead3",
+  "branch": "main",
+  "tests_passed": true,
+  "coverage_pct": 92,
+  "critical_vulnerabilities": 0,
+  "high_vulnerabilities": 0,
+  "approvals": 2,
+  "rollback_plan_present": true,
+  "change_ticket": "CHG-1042"
+}

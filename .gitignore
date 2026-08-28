@@ -1,0 +1,7 @@
+node_modules/
+contract/target/
+.DS_Store
+.env
+.env.*
+!.env.example
+artifacts/live-*.json

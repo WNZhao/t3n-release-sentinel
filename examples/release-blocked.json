@@ -1,0 +1,13 @@
+{
+  "service": "checkout-api",
+  "environment": "production",
+  "commit_sha": "badc0ffee0ddf00d1234",
+  "branch": "feature/skip-gates",
+  "tests_passed": false,
+  "coverage_pct": 61,
+  "critical_vulnerabilities": 1,
+  "high_vulnerabilities": 4,
+  "approvals": 0,
+  "rollback_plan_present": false,
+  "change_ticket": null
+}

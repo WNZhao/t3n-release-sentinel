@@ -1,0 +1,22 @@
+/// Release Sentinel runs release-policy decisions inside T3N's TEE.
+/// The private policy is read from a tenant-owned KV map. Only the decision,
+/// policy revision, and non-sensitive reason codes leave the enclave.
+package z:release-sentinel@0.1.0;
+
+world release-sentinel {
+    import host:tenant/tenant-context@1.0.0;
+    import host:interfaces/logging@2.1.0;
+    import host:interfaces/kv-store@2.1.0;
+
+    export contracts;
+}
+
+interface contracts {
+    record generic-input {
+        input: option<list<u8>>,
+        user-profile: option<list<u8>>,
+        context: option<list<u8>>,
+    }
+
+    evaluate-release: func(req: generic-input) -> result<list<u8>, string>;
+}
