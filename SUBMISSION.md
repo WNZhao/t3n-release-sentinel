@@ -29,7 +29,8 @@ An enterprise CI/CD agent backed by a live Terminal 3 TEE contract. It evaluates
 ## Submission links
 
 - GitHub: https://github.com/WNZhao/t3n-release-sentinel
-- Screenshots: `artifacts/screenshots/`
+- Google Doc: https://docs.google.com/document/d/1m6LNs4XuQlsBWjbCBOikkuYu7q2E8q1aX1TOv8WwuVs/edit?usp=sharing
+- Screenshot: https://github.com/WNZhao/t3n-release-sentinel/blob/main/artifacts/screenshots/release-sentinel-live-proof.png
 - Onboarding findings: `docs/ONBOARDING_NOTES.md`
 
 ## Handover
